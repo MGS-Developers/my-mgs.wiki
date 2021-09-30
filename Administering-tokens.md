@@ -27,6 +27,13 @@ If you're helping to administer MyMGS' token system, you'll need to know how to 
 
     Remind users to write their token down somewhere safe, as there's no automated reset process.
 
+### What if the item they need to edit doesn't exist yet?
+No problem! If you want the token owner to _create_ the item their token will be valid for, this is also possible.
+
+Simply open the appropriate editing tab for the intended resource type, and click "Add new". Then, copy the ID shown in the web address (as explained in step 7). Don't actually click "Save", as this would create an empty item which may look weird to users.
+
+You can now add this ID to the user's token, just like normal. They'll then be able to create the item through their dashboard.
+
 ## Editing and deleting tokens
 1. After signing in, select the "Tokens" tab.
 2. Choose the name of the token owner from the list.
