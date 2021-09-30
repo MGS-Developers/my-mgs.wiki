@@ -11,13 +11,11 @@ If you're helping to administer MyMGS' token system, you'll need to know how to 
 
 7. The "Resources" field allows you to specify a comma-separated list of resources the token owner should be able to access (this includes reading, editing, and deleting).
 
-    Resources need to be specified in the form of `type/id`. For example, a club with ID '123AB' would be specified as `clubs/123AB`. An easy way to get this pair is to visit the editing page of the resource through the Admin Dashboard and copy the last portion of the web address.
-    
-    For example, to give a user permission to access cyberSoc, visit the editing page for this club, and copy the portion of the web address shown in red (not including the / before 'club'):
+    Resources need to be specified in the form of `type/id`. For example, a club with ID '123AB' would be specified as `clubs/123AB`. **An easy way to get this pair** is to visit the editing page of the resource through the Admin Dashboard and click the "Copy '...'" button, which will copy exactly what you need to **paste into the Resources field** onto your clipboard:
 
-    ![Demonstrating the URL to use](https://firebasestorage.googleapis.com/v0/b/my-mgs-app.appspot.com/o/cc1267f5-58af-476e-ba7b-8de39e44fd80.png?alt=media&token=5b0db72d-4923-459c-8010-a22a8d64ebd8)
+    ![Copy button](https://firebasestorage.googleapis.com/v0/b/my-mgs-app.appspot.com/o/8d590f82-2007-47a6-a3f0-07268e8fa11f.png?alt=media&token=a5675fe3-6cd7-4fac-a55a-912f9c7a0b5e)
 
-    You can provide the token owner with access to multiple resources by specifying multiple comma-separated identifiers, like this:
+    You can provide the token owner with access to multiple resources by specifying **multiple comma-separated identifiers**, like this:
 
     ![Multiple resources](https://firebasestorage.googleapis.com/v0/b/my-mgs-app.appspot.com/o/a9c00e3b-1c43-4d79-b573-820c98a3d999.png?alt=media&token=2c3fcd9b-410b-45ff-b72d-a30b568d51bc)
 
@@ -30,7 +28,7 @@ If you're helping to administer MyMGS' token system, you'll need to know how to 
 ### What if the item they need to edit doesn't exist yet?
 No problem! If you want the token owner to _create_ the item their token will be valid for, this is also possible.
 
-Simply open the appropriate editing tab for the intended resource type, and click "Add new". Then, copy the ID shown in the web address (as explained in step 7). Don't actually click "Save", as this would create an empty item which may look weird to users.
+Simply open the appropriate editing tab for the intended resource type, and click "Add new". Then, copy the ID shown (as explained in step 7). Don't actually click "Save", as this would create an empty item which may look weird to users.
 
 You can now add this ID to the user's token, just like normal. They'll then be able to create the item through their dashboard.
 
